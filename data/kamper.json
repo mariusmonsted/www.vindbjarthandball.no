@@ -1,28 +1,8 @@
 {
- "oppdatert": "2026-11-29T19:04:27.540Z",
+ "oppdatert": "2026-11-30T13:00:53.686Z",
  "klubb": 60781,
- "antall": 37,
+ "antall": 35,
  "kamper": [
-  {
-   "dato": "2026-11-29",
-   "tid": "13:30",
-   "hall": "Listahallen",
-   "hjemme": "Farsund og Lista ",
-   "borte": "Vindbjart",
-   "klasse": "Jenter 16",
-   "turnering": "Jenter 16, Breddeserie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8406043"
-  },
-  {
-   "dato": "2026-11-29",
-   "tid": "15:30",
-   "hall": "Gimlehallen  1",
-   "hjemme": "Kristiansandkameratene Fotball Klubb 2",
-   "borte": "Vindbjart",
-   "klasse": "5. divisjon Kvinner - 01",
-   "turnering": "5. divisjon Kvinner - 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8402022"
-  },
   {
    "dato": "2026-11-30",
    "tid": "19:00",
