@@ -1,28 +1,8 @@
 {
- "oppdatert": "2026-11-30T13:00:53.686Z",
+ "oppdatert": "2026-12-01T20:32:15.239Z",
  "klubb": 60781,
- "antall": 35,
+ "antall": 33,
  "kamper": [
-  {
-   "dato": "2026-11-30",
-   "tid": "19:00",
-   "hall": "Håneshallen",
-   "hjemme": "Vindbjart/Hånes",
-   "borte": "Randesund 2",
-   "klasse": "Jenter 15",
-   "turnering": "Jenter 15, A-serie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8407033"
-  },
-  {
-   "dato": "2026-11-30",
-   "tid": "19:30",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart ",
-   "borte": "Lund ",
-   "klasse": "Jenter 13",
-   "turnering": "Jenter 13, A-serie 02",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8430786"
-  },
   {
    "dato": "2026-12-01",
    "tid": "18:30",
@@ -45,33 +25,23 @@
   },
   {
    "dato": "2026-12-05",
-   "tid": "10:00",
+   "tid": "10:40",
    "hall": "Flekkerøyhallen",
-   "hjemme": "AK 28 4",
-   "borte": "Vindbjart ",
-   "klasse": "Jenter 10",
-   "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8385340"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "11:45",
-   "hall": "Flekkerøyhallen",
-   "hjemme": "Vindbjart ",
-   "borte": "AK 28 3",
-   "klasse": "Jenter 10",
-   "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8385343"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "12:55",
-   "hall": "Flekkerøyhallen",
-   "hjemme": "Flekkerøy",
+   "hjemme": "Flekkerøy 2",
    "borte": "Vindbjart 2",
    "klasse": "Jenter 10",
    "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8385345"
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518811"
+  },
+  {
+   "dato": "2026-12-05",
+   "tid": "11:20",
+   "hall": "Flekkerøyhallen",
+   "hjemme": "Flekkerøy",
+   "borte": "Vindbjart ",
+   "klasse": "Jenter 10",
+   "turnering": "Jenter 10, ice 5-er-håndball 04",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518812"
   },
   {
    "dato": "2026-12-05",
@@ -95,13 +65,13 @@
   },
   {
    "dato": "2026-12-05",
-   "tid": "14:40",
+   "tid": "14:00",
    "hall": "Flekkerøyhallen",
-   "hjemme": "Vindbjart 2",
+   "hjemme": "Vindbjart ",
    "borte": "Våg 2",
    "klasse": "Jenter 10",
    "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8385348"
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518816"
   },
   {
    "dato": "2026-12-05",
@@ -112,6 +82,16 @@
    "klasse": "Jenter 12",
    "turnering": "Jenter 12, Breddeserie 04",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8444500"
+  },
+  {
+   "dato": "2026-12-05",
+   "tid": "14:40",
+   "hall": "Flekkerøyhallen",
+   "hjemme": "Vindbjart 2",
+   "borte": "Våg ",
+   "klasse": "Jenter 10",
+   "turnering": "Jenter 10, ice 5-er-håndball 04",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518817"
   },
   {
    "dato": "2026-12-05",
