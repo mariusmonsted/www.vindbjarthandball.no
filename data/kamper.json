@@ -1,28 +1,8 @@
 {
- "oppdatert": "2026-12-01T20:32:15.239Z",
+ "oppdatert": "2026-12-03T01:43:12.517Z",
  "klubb": 60781,
- "antall": 33,
+ "antall": 30,
  "kamper": [
-  {
-   "dato": "2026-12-01",
-   "tid": "18:30",
-   "hall": "Sparebanken Sør hallen Vigeland",
-   "hjemme": "Giv Akt",
-   "borte": "Vindbjart/Hånes 2",
-   "klasse": "Jenter 15",
-   "turnering": "Jenter 15, Breddeserie 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8412616"
-  },
-  {
-   "dato": "2026-12-01",
-   "tid": "19:30",
-   "hall": "Mjåvann Idrettshall A",
-   "hjemme": "Tvedestrand ",
-   "borte": "Vindbjart",
-   "klasse": "Gutter 15-16",
-   "turnering": "Gutter 15-16, A/Breddeserie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405432"
-  },
   {
    "dato": "2026-12-05",
    "tid": "10:40",
@@ -52,16 +32,6 @@
    "klasse": "Gutter 15-16",
    "turnering": "Gutter 15-16, A/Breddeserie 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405450"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "13:50",
-   "hall": "Torridalshallen",
-   "hjemme": "Torridal/Øvrebø",
-   "borte": "Vindbjart/Hånes 2",
-   "klasse": "Jenter 15",
-   "turnering": "Jenter 15, Breddeserie 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8453151"
   },
   {
    "dato": "2026-12-05",
