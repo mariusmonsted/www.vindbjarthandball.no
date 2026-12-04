@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-03T01:43:12.517Z",
+ "oppdatert": "2026-12-04T03:56:56.537Z",
  "klubb": 60781,
- "antall": 30,
+ "antall": 29,
  "kamper": [
   {
    "dato": "2026-12-05",
@@ -82,16 +82,6 @@
    "klasse": "Jenter 16",
    "turnering": "Jenter 16, Breddeserie 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8406051"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "15:30",
-   "hall": "Listahallen",
-   "hjemme": "Farsund og Lista",
-   "borte": "Vindbjart/Hånes",
-   "klasse": "Jenter 15",
-   "turnering": "Jenter 15, A-serie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8407046"
   },
   {
    "dato": "2026-12-06",
