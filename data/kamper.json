@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-04T03:56:56.537Z",
+ "oppdatert": "2026-12-05T11:33:42.428Z",
  "klubb": 60781,
- "antall": 29,
+ "antall": 25,
  "kamper": [
   {
    "dato": "2026-12-05",
@@ -22,16 +22,6 @@
    "klasse": "Jenter 10",
    "turnering": "Jenter 10, ice 5-er-håndball 04",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518812"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "13:00",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart",
-   "borte": "MHI/Giv akt/Holum/Marnardal",
-   "klasse": "Gutter 15-16",
-   "turnering": "Gutter 15-16, A/Breddeserie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405450"
   },
   {
    "dato": "2026-12-05",
@@ -95,26 +85,6 @@
   },
   {
    "dato": "2026-12-06",
-   "tid": "13:00",
-   "hall": "Otrahallen",
-   "hjemme": "Otra",
-   "borte": "Vindbjart",
-   "klasse": "Gutter 15-16",
-   "turnering": "Gutter 15-16, A/Breddeserie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405445"
-  },
-  {
-   "dato": "2026-12-06",
-   "tid": "13:00",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart/Hånes 2",
-   "borte": "Farsund og Lista 2",
-   "klasse": "Jenter 15",
-   "turnering": "Jenter 15, Breddeserie 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8412614"
-  },
-  {
-   "dato": "2026-12-06",
    "tid": "15:00",
    "hall": "Venneslahallen",
    "hjemme": "Vindbjart 2",
@@ -132,16 +102,6 @@
    "klasse": "5. divisjon Kvinner - 01",
    "turnering": "5. divisjon Kvinner - 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8434994"
-  },
-  {
-   "dato": "2026-12-09",
-   "tid": "18:00",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart/Hånes",
-   "borte": "Trauma/Grane 2",
-   "klasse": "Jenter 15",
-   "turnering": "Jenter 15, A-serie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8407044"
   },
   {
    "dato": "2026-12-12",
@@ -226,16 +186,6 @@
   {
    "dato": "2026-12-13",
    "tid": "13:00",
-   "hall": "Håneshallen",
-   "hjemme": "Vindbjart/Hånes",
-   "borte": "Lund 2",
-   "klasse": "Jenter 15",
-   "turnering": "Jenter 15, A-serie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8407055"
-  },
-  {
-   "dato": "2026-12-13",
-   "tid": "13:00",
    "hall": "Venneslahallen",
    "hjemme": "Vindbjart",
    "borte": "Tvedestrand 2",
@@ -272,6 +222,16 @@
    "klasse": "Gutter 14",
    "turnering": "Gutter 14, Breddeserie 03",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415635"
+  },
+  {
+   "dato": "2026-12-14",
+   "tid": "19:00",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart",
+   "borte": "MHI/Giv akt/Holum/Marnardal",
+   "klasse": "Gutter 15-16",
+   "turnering": "Gutter 15-16, A/Breddeserie 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405450"
   },
   {
    "dato": "2026-12-15",
