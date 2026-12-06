@@ -1,78 +1,8 @@
 {
- "oppdatert": "2026-12-05T19:09:39.198Z",
+ "oppdatert": "2026-12-06T11:28:25.654Z",
  "klubb": 60781,
- "antall": 25,
+ "antall": 18,
  "kamper": [
-  {
-   "dato": "2026-12-05",
-   "tid": "10:40",
-   "hall": "Flekkerøyhallen",
-   "hjemme": "Flekkerøy 2",
-   "borte": "Vindbjart 2",
-   "klasse": "Jenter 10",
-   "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518811"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "11:20",
-   "hall": "Flekkerøyhallen",
-   "hjemme": "Flekkerøy",
-   "borte": "Vindbjart ",
-   "klasse": "Jenter 10",
-   "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518812"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "14:00",
-   "hall": "Flekkerøyhallen",
-   "hjemme": "Vindbjart ",
-   "borte": "Våg 2",
-   "klasse": "Jenter 10",
-   "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518816"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "14:40",
-   "hall": "Otrahallen",
-   "hjemme": "Otra",
-   "borte": "Vindbjart ",
-   "klasse": "Jenter 12",
-   "turnering": "Jenter 12, Breddeserie 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8444500"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "14:40",
-   "hall": "Flekkerøyhallen",
-   "hjemme": "Vindbjart 2",
-   "borte": "Våg ",
-   "klasse": "Jenter 10",
-   "turnering": "Jenter 10, ice 5-er-håndball 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518817"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "14:50",
-   "hall": "Mandalshallen nye",
-   "hjemme": "MHI/Holum 2",
-   "borte": "Vindbjart/Øvrebø",
-   "klasse": "Gutter 14",
-   "turnering": "Gutter 14, Breddeserie 03",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415624"
-  },
-  {
-   "dato": "2026-12-05",
-   "tid": "15:10",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart",
-   "borte": "Express/Hisøy 2",
-   "klasse": "Jenter 16",
-   "turnering": "Jenter 16, Breddeserie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8406051"
-  },
   {
    "dato": "2026-12-06",
    "tid": "11:00",
