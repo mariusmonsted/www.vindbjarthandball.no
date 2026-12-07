@@ -1,38 +1,8 @@
 {
- "oppdatert": "2026-12-06T19:07:31.335Z",
+ "oppdatert": "2026-12-07T12:47:04.002Z",
  "klubb": 60781,
- "antall": 18,
+ "antall": 15,
  "kamper": [
-  {
-   "dato": "2026-12-06",
-   "tid": "11:00",
-   "hall": "Idda Arena",
-   "hjemme": "Kristiansand 2",
-   "borte": "Vindbjart ",
-   "klasse": "Jenter 12",
-   "turnering": "Jenter 12, Breddeserie 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8444491"
-  },
-  {
-   "dato": "2026-12-06",
-   "tid": "15:00",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart 2",
-   "borte": "Randesund 4",
-   "klasse": "Jenter 13",
-   "turnering": "Jenter 13, Breddeserie 03",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8430916"
-  },
-  {
-   "dato": "2026-12-06",
-   "tid": "15:30",
-   "hall": "Nedeneshallen",
-   "hjemme": "Strømmen Glimt 3",
-   "borte": "Vindbjart",
-   "klasse": "5. divisjon Kvinner - 01",
-   "turnering": "5. divisjon Kvinner - 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8434994"
-  },
   {
    "dato": "2026-12-12",
    "tid": "11:00",
