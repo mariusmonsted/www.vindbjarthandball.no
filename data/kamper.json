@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-07T12:47:04.002Z",
+ "oppdatert": "2026-12-08T13:58:44.421Z",
  "klubb": 60781,
  "antall": 15,
  "kamper": [
@@ -105,6 +105,16 @@
   },
   {
    "dato": "2026-12-13",
+   "tid": "16:00",
+   "hall": "Stueneshallen",
+   "hjemme": "Sørfjell",
+   "borte": "Vindbjart/Øvrebø",
+   "klasse": "Gutter 14",
+   "turnering": "Gutter 14, Breddeserie 03",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415635"
+  },
+  {
+   "dato": "2026-12-13",
    "tid": "17:15",
    "hall": "Venneslahallen",
    "hjemme": "Grane Arendal 3",
@@ -112,16 +122,6 @@
    "klasse": "Jenter 12 C-serie Agder",
    "turnering": "Jenter 12 C-serie Agder",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8492393"
-  },
-  {
-   "dato": "2026-12-13",
-   "tid": "17:30",
-   "hall": "Stueneshallen",
-   "hjemme": "Sørfjell",
-   "borte": "Vindbjart/Øvrebø",
-   "klasse": "Gutter 14",
-   "turnering": "Gutter 14, Breddeserie 03",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415635"
   },
   {
    "dato": "2026-12-14",
