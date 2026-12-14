@@ -1,58 +1,8 @@
 {
- "oppdatert": "2026-12-13T17:06:17.945Z",
+ "oppdatert": "2026-12-14T02:23:23.474Z",
  "klubb": 60781,
- "antall": 8,
+ "antall": 3,
  "kamper": [
-  {
-   "dato": "2026-12-13",
-   "tid": "11:50",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart ",
-   "borte": "Våg ",
-   "klasse": "Jenter 12",
-   "turnering": "Jenter 12, Breddeserie 04",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8444503"
-  },
-  {
-   "dato": "2026-12-13",
-   "tid": "13:00",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart",
-   "borte": "Tvedestrand 2",
-   "klasse": "5. divisjon Kvinner - 01",
-   "turnering": "5. divisjon Kvinner - 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8476195"
-  },
-  {
-   "dato": "2026-12-13",
-   "tid": "14:45",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart 2",
-   "borte": "Søgne 3",
-   "klasse": "Jenter 12 C-serie Agder",
-   "turnering": "Jenter 12 C-serie Agder",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8492391"
-  },
-  {
-   "dato": "2026-12-13",
-   "tid": "16:00",
-   "hall": "Stueneshallen",
-   "hjemme": "Sørfjell",
-   "borte": "Vindbjart/Øvrebø",
-   "klasse": "Gutter 14",
-   "turnering": "Gutter 14, Breddeserie 03",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415635"
-  },
-  {
-   "dato": "2026-12-13",
-   "tid": "17:15",
-   "hall": "Venneslahallen",
-   "hjemme": "Grane Arendal 3",
-   "borte": "Vindbjart 2",
-   "klasse": "Jenter 12 C-serie Agder",
-   "turnering": "Jenter 12 C-serie Agder",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8492393"
-  },
   {
    "dato": "2026-12-14",
    "tid": "19:00",
