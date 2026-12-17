@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-16T13:59:34.263Z",
+ "oppdatert": "2026-12-17T09:20:39.879Z",
  "klubb": 60781,
- "antall": 1,
+ "antall": 2,
  "kamper": [
   {
    "dato": "2026-12-19",
@@ -12,6 +12,16 @@
    "klasse": "Jenter 16",
    "turnering": "Jenter 16, Breddeserie 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8406066"
+  },
+  {
+   "dato": "2027-01-07",
+   "tid": "17:00",
+   "hall": "Gimlehallen  1",
+   "hjemme": "Gimletroll",
+   "borte": "Vindbjart",
+   "klasse": "Jenter 16",
+   "turnering": "Jenter 16, Breddeserie 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8406069"
   }
  ]
 }
