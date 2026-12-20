@@ -1,18 +1,8 @@
 {
- "oppdatert": "2026-12-19T15:44:29.933Z",
+ "oppdatert": "2026-12-20T09:02:59.899Z",
  "klubb": 60781,
- "antall": 6,
+ "antall": 12,
  "kamper": [
-  {
-   "dato": "2026-12-19",
-   "tid": "14:20",
-   "hall": "Venneslahallen",
-   "hjemme": "Vindbjart",
-   "borte": "Kristiansand 2",
-   "klasse": "Jenter 16",
-   "turnering": "Jenter 16, Breddeserie 01",
-   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8406066"
-  },
   {
    "dato": "2027-01-07",
    "tid": "17:00",
@@ -62,6 +52,76 @@
    "klasse": "Jenter 10",
    "turnering": "Jenter 10, ice 5-er-håndball 04",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8518826"
+  },
+  {
+   "dato": "2027-01-10",
+   "tid": "11:00",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart ",
+   "borte": "AK 28",
+   "klasse": "Jenter 12",
+   "turnering": "Jenter 12, Breddeserie 04",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8444513"
+  },
+  {
+   "dato": "2027-01-10",
+   "tid": "12:00",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart 2",
+   "borte": "Risør",
+   "klasse": "Jenter 13",
+   "turnering": "Jenter 13, Breddeserie 03",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8430926"
+  },
+  {
+   "dato": "2027-01-10",
+   "tid": "13:00",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart",
+   "borte": "MHI 2",
+   "klasse": "Jenter 14",
+   "turnering": "Jenter 14, Breddeserie 05",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8428947"
+  },
+  {
+   "dato": "2027-01-10",
+   "tid": "14:00",
+   "hall": "Mjåvann Idrettshall A",
+   "hjemme": "Tvedestrand ",
+   "borte": "Vindbjart",
+   "klasse": "5. divisjon Kvinner - 01",
+   "turnering": "5. divisjon Kvinner - 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8402000"
+  },
+  {
+   "dato": "2027-01-10",
+   "tid": "14:00",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart/Øvrebø",
+   "borte": "Øyestad 2",
+   "klasse": "Gutter 14",
+   "turnering": "Gutter 14, Breddeserie 03",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415652"
+  },
+  {
+   "dato": "2027-01-10",
+   "tid": "15:20",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart/Hånes 2",
+   "borte": "Farsund og Lista 2",
+   "klasse": "Jenter 15",
+   "turnering": "Jenter 15, Breddeserie 04",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8412614"
+  },
+  {
+   "dato": "2027-01-10",
+   "tid": "16:50",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart",
+   "borte": "Farsund og Lista 2",
+   "klasse": "Gutter 15-16",
+   "turnering": "Gutter 15-16, A/Breddeserie 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405465"
   }
  ]
 }
