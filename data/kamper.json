@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-21T10:10:14.621Z",
+ "oppdatert": "2026-12-22T09:53:34.819Z",
  "klubb": 60781,
- "antall": 12,
+ "antall": 13,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -122,6 +122,16 @@
    "klasse": "Gutter 15-16",
    "turnering": "Gutter 15-16, A/Breddeserie 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405465"
+  },
+  {
+   "dato": "2027-01-12",
+   "tid": "19:30",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart/Øvrebø",
+   "borte": "Trauma ",
+   "klasse": "Gutter 14",
+   "turnering": "Gutter 14, Breddeserie 03",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415615"
   }
  ]
 }
