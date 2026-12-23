@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-22T09:53:34.819Z",
+ "oppdatert": "2026-12-23T09:38:15.301Z",
  "klubb": 60781,
- "antall": 13,
+ "antall": 14,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -132,6 +132,16 @@
    "klasse": "Gutter 14",
    "turnering": "Gutter 14, Breddeserie 03",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415615"
+  },
+  {
+   "dato": "2027-01-13",
+   "tid": "17:30",
+   "hall": "Grimstadhallen - Håndball",
+   "hjemme": "Grimstad studentidrettslag",
+   "borte": "Vindbjart",
+   "klasse": "5. divisjon Kvinner - 01",
+   "turnering": "5. divisjon Kvinner - 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8402049"
   }
  ]
 }
