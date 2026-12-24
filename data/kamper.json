@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-23T09:38:15.301Z",
+ "oppdatert": "2026-12-24T09:54:11.615Z",
  "klubb": 60781,
- "antall": 14,
+ "antall": 15,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -142,6 +142,16 @@
    "klasse": "5. divisjon Kvinner - 01",
    "turnering": "5. divisjon Kvinner - 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8402049"
+  },
+  {
+   "dato": "2027-01-14",
+   "tid": "19:00",
+   "hall": "Otrahallen",
+   "hjemme": "Otra",
+   "borte": "Vindbjart",
+   "klasse": "Gutter 15-16",
+   "turnering": "Gutter 15-16, A/Breddeserie 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405445"
   }
  ]
 }
