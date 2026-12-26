@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-25T09:56:52.133Z",
+ "oppdatert": "2026-12-26T09:28:57.380Z",
  "klubb": 60781,
- "antall": 15,
+ "antall": 27,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -152,6 +152,126 @@
    "klasse": "Gutter 15-16",
    "turnering": "Gutter 15-16, A/Breddeserie 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405445"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "10:00",
+   "hall": "Nodelandshallen - Mini 1",
+   "hjemme": "Grindheim ",
+   "borte": "Vindbjart ",
+   "klasse": "Jenter 9",
+   "turnering": "Jenter 9, ice 4-er- og 5-er-håndball 05",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528696"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "10:30",
+   "hall": "Nodelandshallen - Mini 1",
+   "hjemme": "Greipstad 2",
+   "borte": "Vindbjart 2",
+   "klasse": "Jenter 9",
+   "turnering": "Jenter 9, ice 4-er- og 5-er-håndball 05",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528698"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "10:30",
+   "hall": "Nodelandshallen - Mini 2",
+   "hjemme": "Vindbjart ",
+   "borte": "Greipstad ",
+   "klasse": "Jenter 9",
+   "turnering": "Jenter 9, ice 4-er- og 5-er-håndball 05",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528699"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "10:45",
+   "hall": "Granehallen",
+   "hjemme": "Vindbjart 2",
+   "borte": "Søgne 3",
+   "klasse": "Jenter 12 C-serie Agder",
+   "turnering": "Jenter 12 C-serie Agder",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528989"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "11:30",
+   "hall": "Nodelandshallen - Mini 1",
+   "hjemme": "Søgne ",
+   "borte": "Vindbjart ",
+   "klasse": "Jenter 9",
+   "turnering": "Jenter 9, ice 4-er- og 5-er-håndball 05",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528702"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "12:30",
+   "hall": "Nodelandshallen - Mini 2",
+   "hjemme": "Otra ",
+   "borte": "Vindbjart 2",
+   "klasse": "Jenter 9",
+   "turnering": "Jenter 9, ice 4-er- og 5-er-håndball 05",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528707"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "13:00",
+   "hall": "Nodelandshallen - Mini 1",
+   "hjemme": "Søgne 2",
+   "borte": "Vindbjart 2",
+   "klasse": "Jenter 9",
+   "turnering": "Jenter 9, ice 4-er- og 5-er-håndball 05",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528708"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "13:00",
+   "hall": "Granehallen",
+   "hjemme": "Trauma 2",
+   "borte": "Vindbjart 2",
+   "klasse": "Jenter 12 C-serie Agder",
+   "turnering": "Jenter 12 C-serie Agder",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8528990"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "15:00",
+   "hall": "Sukkevann idrettshall",
+   "hjemme": "Vindbjart 3",
+   "borte": "Spangereid ",
+   "klasse": "Jenter 13 C-serie Agder",
+   "turnering": "Jenter 13 C-serie Agder",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8510210"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "16:00",
+   "hall": "Lyngdalshallen",
+   "hjemme": "Lyngdal 2",
+   "borte": "Vindbjart/Øvrebø",
+   "klasse": "Gutter 14",
+   "turnering": "Gutter 14, Breddeserie 03",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8415648"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "16:00",
+   "hall": "Flekkerøyhallen",
+   "hjemme": "Flekkerøy",
+   "borte": "Vindbjart ",
+   "klasse": "Jenter 12",
+   "turnering": "Jenter 12, Breddeserie 04",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8444509"
+  },
+  {
+   "dato": "2027-01-16",
+   "tid": "16:30",
+   "hall": "Sukkevann idrettshall",
+   "hjemme": "Randesund 5",
+   "borte": "Vindbjart 3",
+   "klasse": "Jenter 13 C-serie Agder",
+   "turnering": "Jenter 13 C-serie Agder",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8510209"
   }
  ]
 }
