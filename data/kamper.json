@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-26T16:48:15.744Z",
+ "oppdatert": "2026-12-27T09:52:27.756Z",
  "klubb": 60781,
- "antall": 27,
+ "antall": 29,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -272,6 +272,26 @@
    "klasse": "Jenter 13 C-serie Agder",
    "turnering": "Jenter 13 C-serie Agder",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8510209"
+  },
+  {
+   "dato": "2027-01-17",
+   "tid": "10:40",
+   "hall": "Møglestuhallen",
+   "hjemme": "Il Vindbjart",
+   "borte": "Våg 2",
+   "klasse": "REMA 1000 Hjerteligaen Agder B01",
+   "turnering": "REMA 1000 Hjerteligaen Agder B01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8437101"
+  },
+  {
+   "dato": "2027-01-17",
+   "tid": "12:00",
+   "hall": "Møglestuhallen",
+   "hjemme": "Våg 1",
+   "borte": "Il Vindbjart",
+   "klasse": "REMA 1000 Hjerteligaen Agder B01",
+   "turnering": "REMA 1000 Hjerteligaen Agder B01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8437102"
   }
  ]
 }
