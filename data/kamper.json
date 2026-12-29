@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-28T10:55:38.116Z",
+ "oppdatert": "2026-12-29T10:30:10.319Z",
  "klubb": 60781,
- "antall": 29,
+ "antall": 30,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -292,6 +292,16 @@
    "klasse": "REMA 1000 Hjerteligaen Agder B01",
    "turnering": "REMA 1000 Hjerteligaen Agder B01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8437102"
+  },
+  {
+   "dato": "2027-01-19",
+   "tid": "19:30",
+   "hall": "Venneslahallen",
+   "hjemme": "Vindbjart",
+   "borte": "MHI/Giv akt/Holum/Marnardal",
+   "klasse": "Gutter 15-16",
+   "turnering": "Gutter 15-16, A/Breddeserie 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405450"
   }
  ]
 }
