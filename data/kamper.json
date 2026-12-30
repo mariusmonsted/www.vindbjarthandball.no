@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-29T10:30:10.319Z",
+ "oppdatert": "2026-12-30T10:22:38.750Z",
  "klubb": 60781,
- "antall": 30,
+ "antall": 31,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -302,6 +302,16 @@
    "klasse": "Gutter 15-16",
    "turnering": "Gutter 15-16, A/Breddeserie 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8405450"
+  },
+  {
+   "dato": "2027-01-20",
+   "tid": "20:00",
+   "hall": "Granehallen",
+   "hjemme": "Grane Arendal 3",
+   "borte": "Vindbjart",
+   "klasse": "5. divisjon Kvinner - 01",
+   "turnering": "5. divisjon Kvinner - 01",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8402057"
   }
  ]
 }
