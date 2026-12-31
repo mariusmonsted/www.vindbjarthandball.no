@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-30T10:22:38.750Z",
+ "oppdatert": "2026-12-31T10:17:10.513Z",
  "klubb": 60781,
- "antall": 31,
+ "antall": 32,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -312,6 +312,16 @@
    "klasse": "5. divisjon Kvinner - 01",
    "turnering": "5. divisjon Kvinner - 01",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8402057"
+  },
+  {
+   "dato": "2027-01-21",
+   "tid": "17:00",
+   "hall": "Øvrebøhallen",
+   "hjemme": "Torridal/Øvrebø",
+   "borte": "Vindbjart/Hånes 2",
+   "klasse": "Jenter 15",
+   "turnering": "Jenter 15, Breddeserie 04",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8453151"
   }
  ]
 }
