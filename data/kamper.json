@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-31T10:17:10.513Z",
+ "oppdatert": "2027-01-01T10:45:04.543Z",
  "klubb": 60781,
- "antall": 32,
+ "antall": 33,
  "kamper": [
   {
    "dato": "2027-01-07",
@@ -322,6 +322,16 @@
    "klasse": "Jenter 15",
    "turnering": "Jenter 15, Breddeserie 04",
    "url": "https://www.handball.no/system/kamper/kamp/?matchid=8453151"
+  },
+  {
+   "dato": "2027-01-22",
+   "tid": "17:00",
+   "hall": "Marvikshallen",
+   "hjemme": "Lund 2",
+   "borte": "Vindbjart ",
+   "klasse": "Jenter 12",
+   "turnering": "Jenter 12, Breddeserie 04",
+   "url": "https://www.handball.no/system/kamper/kamp/?matchid=8444536"
   }
  ]
 }
